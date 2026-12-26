@@ -35,6 +35,8 @@ The part that works anywhere is [tools/audit-docs](tools/audit-docs). In [the ex
 
 ```
 $ node tools/audit-docs/audit-docs.mjs example
+4 documents compared with the repository, 8 code files read
+
 5 not true
   docs/api.md:3   count   "The three endpoints", and src/routes/*.js has 4
   docs/api.md:9   path    src/routes/update.js does not exist

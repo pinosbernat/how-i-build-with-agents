@@ -1,0 +1,3 @@
+{
+  "counts": [{ "what": "endpoints", "files": "src/routes/*.js" }]
+}

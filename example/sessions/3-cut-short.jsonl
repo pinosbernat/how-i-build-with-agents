@@ -1,0 +1,4 @@
+{"type":"user","timestamp":"2000-01-03T16:00:00.000Z","message":{"role":"user","content":"Invented session. Why does a removed link still answer?"}}
+{"type":"assistant","timestamp":"2000-01-03T16:00:07.000Z","message":{"id":"msg_c1","model":"claude-example","role":"assistant","content":[{"type":"text","text":"Looking."}],"usage":{"input_tokens":9,"cache_creation_input_tokens":4300,"cache_read_input_tokens":41500,"output_tokens":60}}}
+{"type":"assistant","timestamp":"2000-01-03T16:02:00.000Z","message":{"id":"msg_c2","model":"claude-example","role":"assistant","content":[{"type":"text","text":"It does not: the test had the wrong code."}],"usage":{"input_tokens":7,"cache_creation_input_tokens":3900,"cache_read_input_tokens":45809,"output_tokens":120}}}
+{"type":"assistant","timestamp":"2000-01-03T16:02:30.000Z","message":{"id":"msg_c3","model":"claude-example","role":"assistant","usage":{"input_tok

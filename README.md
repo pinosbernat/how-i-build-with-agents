@@ -51,7 +51,7 @@ Now it's a plain insert, and a duplicate-key error counts as delivered. The real
 
 The fix has a hole, found while writing this page and still open. If the server's reply is lost and new events come in before the retry, the app deletes the new ones too.
 
-## Unclear spec: six out of six misread one sentence
+## Unclear spec: six out of six misread the same two sentences
 
 Six agents turned fourteen sentences about sharing a car into access rules. One was "The buyer gets the car's history, not the seller's life." All six hid every trip from the buyer, including the buyer's own. The sentence doesn't say which trips.
 
